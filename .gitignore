@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.spec
+*.log
+*_专利年费通知函_*.xlsx
+*_专利年费通知函_*.pdf
+~$*
